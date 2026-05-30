@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Land Record Table</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    padding:30px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+h2{
+    text-align:center;
+    color:#2c3e50;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#1e88e5;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+    border:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f8f9fa;
+}
+
+.btn{
+    padding:8px 14px;
+    border:none;
+    border-radius:6px;
+    color:white;
+    text-decoration:none;
+    display:inline-block;
+    font-weight:bold;
+}
+
+.download{
+    background:#28a745;
+}
+
+.download:hover{
+    background:#218838;
+}
+
+.map{
+    background:#ff9800;
+}
+
+.map:hover{
+    background:#e68900;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Land Record Details</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Village</th>
+            <th>Khata No.</th>
+            <th>Plot No.</th>
+            <th>Land (Decimal)</th>
+            <th>Deed</th>
+            <th>Map</th>
+        </tr>
+
+        <tr>
+            <td>Mohammad Zaya Uddin</td>
+            <td>Jamui</td>
+            <td>25</td>
+            <td>5</td>
+            <td>3.60</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/EzeqVbEr23uoJSDW6" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Mohammad Zaya Uddin</td>
+            <td>Taranpur</td>
+            <td>49</td>
+            <td>48</td>
+            <td>82</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/FN69q33kA6LT6yyq6" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Mohammad Zaya Uddin</td>
+            <td>Arsar</td>
+            <td>731</td>
+            <td>1933</td>
+            <td>34</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/cpqFgboeKeFMyFbD9" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Mohammad Zaya Uddin</td>
+            <td>Arsar</td>
+            <td>198</td>
+            <td>174</td>
+            <td>22</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/L2S546vneiqU8JsF9" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Mohammad Zaya Uddin</td>
+            <td>Arsar</td>
+            <td>384</td>
+            <td>1605</td>
+            <td>6</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/24UnAGHpHcd8mp1RA" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Mohammad Zaya Uddin</td>
+            <td>Arsar</td>
+            <td>370</td>
+            <td>1606</td>
+            <td>5.25</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/keLqPsACqCU9N3tY9" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Nusarat Khatun</td>
+            <td>Tamanpur</td>
+            <td>17</td>
+            <td>101</td>
+            <td>5.25</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/RcSAcUiexvUhmzwt5" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Nusarat Khatun</td>
+            <td>Arsar</td>
+            <td>384</td>
+            <td>1390</td>
+            <td>3.5</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/ZJQDroAMBDaBvFwo6" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Nusarat Khatun</td>
+            <td>Arsar</td>
+            <td>384</td>
+            <td>339</td>
+            <td>52.5</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/9NwFBFaDSDydTmCD7" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Nusarat Khatun</td>
+            <td>Arsar</td>
+            <td>384</td>
+            <td>339</td>
+            <td>26</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/6qUxgoiyvmmTkxwQ8" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Nusarat Khatun</td>
+            <td>Arsar</td>
+            <td>78</td>
+            <td>363</td>
+            <td>13</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/HRDN7BBDytDT1eYW6" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Nusarat Khatun</td>
+            <td>Arsar</td>
+            <td>384</td>
+            <td>360</td>
+            <td>49</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://https://maps.app.goo.gl/ko56BaBw5SnQxUzT7" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Nusarat Khatun</td>
+            <td>Arsar</td>
+            <td>490</td>
+            <td>364</td>
+            <td>28</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/mFW8z3Qa5xXZa77U6" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Nusarat Khatun and Tarannum parweeen</td>
+            <td>Arsar</td>
+            <td>435</td>
+            <td>931</td>
+            <td>44</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/eY8gCgeUYuAQiRan6" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Nusarat Khatun and Tarannum parweeen</td>
+            <td>Arsar</td>
+            <td>435</td>
+            <td>210</td>
+            <td>18</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/457hYXrVz1ECY6cE8" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Nusarat Khatun and Tarannum parweeen</td>
+            <td>Arsar</td>
+            <td>412</td>
+            <td>1064</td>
+            <td>11</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/W1PpTNSK6yYg3QUMA" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+<tr>
+            <td>Nusarat Khatun and Tarannum parweeen</td>
+            <td>Arsar</td>
+            <td>436</td>
+            <td>936</td>
+            <td>12</td>
+            <td>
+                <a href="deed.pdf" class="btn download" download>
+                    Download
+                </a>
+            </td>
+            <td>
+                <a href="https://maps.app.goo.gl/bgm6fkSgsCKCkDW3A" class="btn map" target="_blank">
+                    View Map
+                </a>
+            </td>
+        </tr>
+
+
+
+    </table>
+</div>
+
+</body>
+</html>
